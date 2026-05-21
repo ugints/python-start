@@ -1,0 +1,413 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		CC4234567890ABCDEF012345 /* GintsApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB4234567890ABCDEF012345 /* GintsApp.swift */; };
+		FF4234567890ABCDEF012345 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = EE4234567890ABCDEF012345 /* Assets.xcassets */; };
+		BB5234567890ABCDEF012345 /* Task.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA5234567890ABCDEF012345 /* Task.swift */; };
+		DD5234567890ABCDEF012345 /* GintsReminder.swift in Sources */ = {isa = PBXBuildFile; fileRef = CC5234567890ABCDEF012345 /* GintsReminder.swift */; };
+		FF5234567890ABCDEF012345 /* TaskViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = EE5234567890ABCDEF012345 /* TaskViewModel.swift */; };
+		BB6234567890ABCDEF012345 /* ReminderViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA6234567890ABCDEF012345 /* ReminderViewModel.swift */; };
+		DD6234567890ABCDEF012345 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CC6234567890ABCDEF012345 /* ContentView.swift */; };
+		FF6234567890ABCDEF012345 /* TodayView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EE6234567890ABCDEF012345 /* TodayView.swift */; };
+		BB7234567890ABCDEF012345 /* TasksView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA7234567890ABCDEF012345 /* TasksView.swift */; };
+		DD7234567890ABCDEF012345 /* AddTaskView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CC7234567890ABCDEF012345 /* AddTaskView.swift */; };
+		FF7234567890ABCDEF012345 /* RemindersView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EE7234567890ABCDEF012345 /* RemindersView.swift */; };
+		BB8234567890ABCDEF012345 /* AddReminderView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA8234567890ABCDEF012345 /* AddReminderView.swift */; };
+		DD8234567890ABCDEF012345 /* TaskRow.swift in Sources */ = {isa = PBXBuildFile; fileRef = CC8234567890ABCDEF012345 /* TaskRow.swift */; };
+		FF8234567890ABCDEF012345 /* NotificationManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = EE8234567890ABCDEF012345 /* NotificationManager.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		DD2234567890ABCDEF012345 /* GintsApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = GintsApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		BB4234567890ABCDEF012345 /* GintsApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GintsApp.swift; sourceTree = "<group>"; };
+		DD4234567890ABCDEF012345 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		EE4234567890ABCDEF012345 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		AA5234567890ABCDEF012345 /* Task.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Task.swift; sourceTree = "<group>"; };
+		CC5234567890ABCDEF012345 /* GintsReminder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GintsReminder.swift; sourceTree = "<group>"; };
+		EE5234567890ABCDEF012345 /* TaskViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TaskViewModel.swift; sourceTree = "<group>"; };
+		AA6234567890ABCDEF012345 /* ReminderViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReminderViewModel.swift; sourceTree = "<group>"; };
+		CC6234567890ABCDEF012345 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		EE6234567890ABCDEF012345 /* TodayView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TodayView.swift; sourceTree = "<group>"; };
+		AA7234567890ABCDEF012345 /* TasksView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TasksView.swift; sourceTree = "<group>"; };
+		CC7234567890ABCDEF012345 /* AddTaskView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddTaskView.swift; sourceTree = "<group>"; };
+		EE7234567890ABCDEF012345 /* RemindersView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RemindersView.swift; sourceTree = "<group>"; };
+		AA8234567890ABCDEF012345 /* AddReminderView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddReminderView.swift; sourceTree = "<group>"; };
+		CC8234567890ABCDEF012345 /* TaskRow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TaskRow.swift; sourceTree = "<group>"; };
+		EE8234567890ABCDEF012345 /* NotificationManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationManager.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		AA3234567890ABCDEF012345 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		BB1234567890ABCDEF012345 /* GintsApp */ = {
+			isa = PBXGroup;
+			children = (
+				DD1234567890ABCDEF012345 /* GintsApp */,
+				CC1234567890ABCDEF012345 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		CC1234567890ABCDEF012345 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				DD2234567890ABCDEF012345 /* GintsApp.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		DD1234567890ABCDEF012345 /* GintsApp */ = {
+			isa = PBXGroup;
+			children = (
+				BB4234567890ABCDEF012345 /* GintsApp.swift */,
+				DD4234567890ABCDEF012345 /* Info.plist */,
+				EE4234567890ABCDEF012345 /* Assets.xcassets */,
+				EE1234567890ABCDEF012345 /* Models */,
+				FF1234567890ABCDEF012345 /* ViewModels */,
+				AA2234567890ABCDEF012345 /* Views */,
+				BB2234567890ABCDEF012345 /* Managers */,
+			);
+			path = GintsApp;
+			sourceTree = "<group>";
+		};
+		EE1234567890ABCDEF012345 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				AA5234567890ABCDEF012345 /* Task.swift */,
+				CC5234567890ABCDEF012345 /* GintsReminder.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		FF1234567890ABCDEF012345 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				EE5234567890ABCDEF012345 /* TaskViewModel.swift */,
+				AA6234567890ABCDEF012345 /* ReminderViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		AA2234567890ABCDEF012345 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				CC6234567890ABCDEF012345 /* ContentView.swift */,
+				EE6234567890ABCDEF012345 /* TodayView.swift */,
+				AA7234567890ABCDEF012345 /* TasksView.swift */,
+				CC7234567890ABCDEF012345 /* AddTaskView.swift */,
+				EE7234567890ABCDEF012345 /* RemindersView.swift */,
+				AA8234567890ABCDEF012345 /* AddReminderView.swift */,
+				CC8234567890ABCDEF012345 /* TaskRow.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		BB2234567890ABCDEF012345 /* Managers */ = {
+			isa = PBXGroup;
+			children = (
+				EE8234567890ABCDEF012345 /* NotificationManager.swift */,
+			);
+			path = Managers;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		CC2234567890ABCDEF012345 /* GintsApp */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = CC3234567890ABCDEF012345 /* Build configuration list for PBXNativeTarget "GintsApp" */;
+			buildPhases = (
+				EE2234567890ABCDEF012345 /* Sources */,
+				AA3234567890ABCDEF012345 /* Frameworks */,
+				FF2234567890ABCDEF012345 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = GintsApp;
+			productName = GintsApp;
+			productReference = DD2234567890ABCDEF012345 /* GintsApp.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		AA1234567890ABCDEF012345 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					CC2234567890ABCDEF012345 = {
+						CreatedOnToolsVersion = 15.0;
+					};
+				};
+			};
+			buildConfigurationList = BB3234567890ABCDEF012345 /* Build configuration list for PBXProject "GintsApp" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = BB1234567890ABCDEF012345;
+			productRefGroup = CC1234567890ABCDEF012345 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				CC2234567890ABCDEF012345 /* GintsApp */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		FF2234567890ABCDEF012345 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FF4234567890ABCDEF012345 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		EE2234567890ABCDEF012345 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				CC4234567890ABCDEF012345 /* GintsApp.swift in Sources */,
+				BB5234567890ABCDEF012345 /* Task.swift in Sources */,
+				DD5234567890ABCDEF012345 /* GintsReminder.swift in Sources */,
+				FF5234567890ABCDEF012345 /* TaskViewModel.swift in Sources */,
+				BB6234567890ABCDEF012345 /* ReminderViewModel.swift in Sources */,
+				DD6234567890ABCDEF012345 /* ContentView.swift in Sources */,
+				FF6234567890ABCDEF012345 /* TodayView.swift in Sources */,
+				BB7234567890ABCDEF012345 /* TasksView.swift in Sources */,
+				DD7234567890ABCDEF012345 /* AddTaskView.swift in Sources */,
+				FF7234567890ABCDEF012345 /* RemindersView.swift in Sources */,
+				BB8234567890ABCDEF012345 /* AddReminderView.swift in Sources */,
+				DD8234567890ABCDEF012345 /* TaskRow.swift in Sources */,
+				FF8234567890ABCDEF012345 /* NotificationManager.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		DD3234567890ABCDEF012345 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		EE3234567890ABCDEF012345 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		FF3234567890ABCDEF012345 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = GintsApp/Info.plist;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = NO;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = NO;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.gints.GintsApp";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		AA4234567890ABCDEF012345 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = GintsApp/Info.plist;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = NO;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = NO;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.gints.GintsApp";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		BB3234567890ABCDEF012345 /* Build configuration list for PBXProject "GintsApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				DD3234567890ABCDEF012345 /* Debug */,
+				EE3234567890ABCDEF012345 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		CC3234567890ABCDEF012345 /* Build configuration list for PBXNativeTarget "GintsApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FF3234567890ABCDEF012345 /* Debug */,
+				AA4234567890ABCDEF012345 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = AA1234567890ABCDEF012345 /* Project object */;
+}
